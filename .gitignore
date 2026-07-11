@@ -11,6 +11,9 @@ venv/
 env/
 ENV/
 
+# Photos
+images/
+
 # IDE settings
 .vscode/
 
